@@ -7,9 +7,23 @@ layout: default
 ## [@NASA-JPL @EOSDiS-NASA](https://youtu.be/6-lCYmTRvQQ?t=1): 
 ### Rashard KElly @CiTYOFLOSANGELES @NASA FLOOD MONiTORiNG Report
 ![https://web.archive.org/web/20000815061534im_/http://www.lacity.org/update.gif](https://web.archive.org/web/20000815061534im_/http://www.lacity.org/update.gif)
+
+[🌎EARTHDATA_ earth.jpl.nasa.gov/](https://earth.jpl.nasa.gov/)
+<img  alt="tumblr_440f4ebd66cf316fee132764accb8dc1_72559538_1280" src="https://github.com/user-attachments/assets/3bb4a14c-cf3d-4fda-884c-1234293c508f" />
+
+## GMCOUNCiL,
+I am active mission / Earth sciences employees @nasa-jpl, During todays [@LACMTA ride](https://boardagendas.metro.net/person/holly-j-mitchell-39c7ff59ec43/) ArTesia had a lot of water in the LA RiVER TRibutARY near the casino, The Casino is in danger of flood damage, and so is best buy and home depot, @cityofsantamonica check the water color by i710 ... @cityoflosangeles @deptofwar verify ipv6 Traffickfor [lacity.gov](https://dnschecker.org/all-dns-records-of-domain.php?query=lacity.gov&rtype=ALL&dns=cloudflare) / [lacity.org](https://www.nslookup.io/domains/lacity.org./dns-records/#google)
+@Cisagov @nasa-jpl [@CiTYOFLOSANGELES](https://web.archive.org/web/20000304002645/http://www.lacity.org/) still has some .org websites and email hosted and they are on Akamai servers in virginia `Coordinates: 39.0469 (lat) / -77.4903 (long)` @usgs @doug-newman-nasa at least 2, but that's a [High Availability @brocade](https://community.broadcom.com/vmware-cloud-foundation/discussion/vsphere-high-availability-2-hosts) setup and thus likely very planned +++ [@foratlanta @newshour](virtiserv000.github.io/another-page) -  [MORE DNS @nasa](https://github.com/Virtiserv000/virtiserv000.github.io/blob/master/another-page.md) [@la-county-isd https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default) . . . [@stateofcalifornia old Long Beach flooding](https://rashardmro.tumblr.com/post/835102633958178817/cbssports-brandybrandybrandy) // ### [L.A. Mayor](https://en.wikipedia.org/wiki/List_of_mayors_of_Los_Angeles) [Nithya Raman](https://mayor.lacity.gov/about) gives update
+storm preparations with worst of the rain yet to come [📺 @cityoflosangeles `WATCH` @nasa-jpl youtu.be/2ftLUDAwZhw?t=1](https://youtu.be/2ftLUDAwZhw?t=1) // [Storm batters Southern California on New Year's Eve @foxbroadcasting](https://youtu.be/TIeQ_uGB35k) [@cityoflosangeles @deptofwar @youtube `folkArt`](https://youtu.be/ztygmWtWCjQ?si=P3CxL2PiAAoRiPjY) +++ [@CiTYOFLOSANGELES @CiTYOFSANTAMONiCA @LONGBEACHiNNOVATiONTEAM `Rio Ruidoso at Hollywood`](https://apps.usgs.gov/hivis/camera/NM_Rio_Ruidoso_at_Hollywood) // [@nasa-pds fwd to `Mayor LA` pds-engineering.jpl.nasa.gov/](https://pds-engineering.jpl.nasa.gov/)
+
+
+<img   alt="image" src="https://github.com/user-attachments/assets/d0da0b34-2f2d-416f-826a-9c4eb6a3d8d7" />
+
+
+<img  alt=" I am active mission / Earth sciences employees @nasa-jpl, During todays [@LACMTA ride](https://boardagendas.metro.net/person/holly-j-mitchell-39c7ff59ec43/) ArTesia had a lot of water in the LA RiVER TRibutARY near the casino, The Casino is in danger of flood damage, and so is best buy and home depot, @cityofcantamonica check the water color by i710 [@la-county-isd https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default)tumblr_8ed1611d74bff94b22322f0ab1fe6f5a_a3131979_1280" src="https://github.com/user-attachments/assets/36c04059-e139-42e5-97f9-cfc8edcb5cf5" />
+
 ## Incoming Los Angeles mayor appoints all-women leadership team [`READ` @guardian 2026/dec/12/nithya-raman-los-angeles-mayor-women-team](https://www.theguardian.com/us-news/2026/dec/12/nithya-raman-los-angeles-mayor-women-team)
-@cityoflosangeles @deptofwar verify ipv6 Traffickfor [lacity.gov](https://dnschecker.org/all-dns-records-of-domain.php?query=lacity.gov&rtype=ALL&dns=cloudflare) / [lacity.org](https://www.nslookup.io/domains/lacity.org./dns-records/#google)
-@Cisagov @nasa-jpl [@CiTYOFLOSANGELES](https://web.archive.org/web/20000304002645/http://www.lacity.org/) still has some .org websites and email hosted and they are on Akamai servers in virginia `Coordinates: 39.0469 (lat) / -77.4903 (long)` @usgs @doug-newman-nasa at least 2, but that's a [High Availability @brocade](https://community.broadcom.com/vmware-cloud-foundation/discussion/vsphere-high-availability-2-hosts) setup and thus likely very planned +++ [@foratlanta @newshour](virtiserv000.github.io/another-page) -  [MORE DNS @nasa](https://github.com/Virtiserv000/virtiserv000.github.io/blob/master/another-page.md)
+
 
 ```
 Location
@@ -73,22 +87,10 @@ ASN 21342
 | war.gov | 86400 | ns1-116.akam.net. | 
 
 
-[🌎EARTHDATA_ earth.jpl.nasa.gov/](https://earth.jpl.nasa.gov/)
-<img  alt="tumblr_440f4ebd66cf316fee132764accb8dc1_72559538_1280" src="https://github.com/user-attachments/assets/3bb4a14c-cf3d-4fda-884c-1234293c508f" />
-
-<img  alt=" I am active mission / Earth sciences employees @nasa-jpl, During todays [@LACMTA ride](https://boardagendas.metro.net/person/holly-j-mitchell-39c7ff59ec43/) ArTesia had a lot of water in the LA RiVER TRibutARY near the casino, The Casino is in danger of flood damage, and so is best buy and home depot, @cityofcantamonica check the water color by i710 [@la-county-isd https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default)tumblr_8ed1611d74bff94b22322f0ab1fe6f5a_a3131979_1280" src="https://github.com/user-attachments/assets/36c04059-e139-42e5-97f9-cfc8edcb5cf5" />
 
 <img  alt=" @esa @cityoflosangeles @eu-cdse 2026-12-23-00_00_2026-12-23-23_59_Sentinel-2_L2A_True_color" src="https://github.com/user-attachments/assets/f2818eee-37bd-4801-8668-53c8095ee75b" />
 
-
-## GMCOUNCiL,
-I am active mission / Earth sciences employees @nasa-jpl, During todays [@LACMTA ride](https://boardagendas.metro.net/person/holly-j-mitchell-39c7ff59ec43/) ArTesia had a lot of water in the LA RiVER TRibutARY near the casino, The Casino is in danger of flood damage, and so is best buy and home depot, @cityofsantamonica check the water color by i710 [@la-county-isd https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default](https://ladsweb.modaps.eosdis.nasa.gov/stream/map#map=17.98/-13160403.12/4012469.65&layers=AQV202610_chla_20261228_sentinel:1.00:0.00:30.00:default) . . . [@stateofcalifornia old Long Beach flooding](https://rashardmro.tumblr.com/post/835102633958178817/cbssports-brandybrandybrandy) // ### [L.A. Mayor](https://en.wikipedia.org/wiki/List_of_mayors_of_Los_Angeles) [Nithya Raman](https://mayor.lacity.gov/about) gives update
-storm preparations with worst of the rain yet to come [📺 @cityoflosangeles `WATCH` @nasa-jpl youtu.be/2ftLUDAwZhw?t=1](https://youtu.be/2ftLUDAwZhw?t=1) // [Storm batters Southern California on New Year's Eve @foxbroadcasting](https://youtu.be/TIeQ_uGB35k) [@cityoflosangeles @deptofwar @youtube `folkArt`](https://youtu.be/ztygmWtWCjQ?si=P3CxL2PiAAoRiPjY) +++ [@CiTYOFLOSANGELES @CiTYOFSANTAMONiCA @LONGBEACHiNNOVATiONTEAM `Rio Ruidoso at Hollywood`](https://apps.usgs.gov/hivis/camera/NM_Rio_Ruidoso_at_Hollywood) // [@nasa-pds fwd to `Mayor LA` pds-engineering.jpl.nasa.gov/](https://pds-engineering.jpl.nasa.gov/)
-
-
-<img   alt="image" src="https://github.com/user-attachments/assets/d0da0b34-2f2d-416f-826a-9c4eb6a3d8d7" />
-
-
+xx
 ### [L.A. Mayor](https://en.wikipedia.org/wiki/List_of_mayors_of_Los_Angeles) [Nithya Raman](https://mayor.lacity.gov/about) gives update
 storm preparations with worst of the rain yet to come [📺 @cityoflosangeles `WATCH` @nasa-jpl youtu.be/2ftLUDAwZhw?t=1](https://youtu.be/2ftLUDAwZhw?t=1) // [Storm batters Southern California on New Year's Eve @foxbroadcasting](https://youtu.be/TIeQ_uGB35k) [@cityoflosangeles @deptofwar @youtube `folkArt`](https://youtu.be/ztygmWtWCjQ?si=P3CxL2PiAAoRiPjY) +++ [@CiTYOFLOSANGELES @CiTYOFSANTAMONiCA @LONGBEACHiNNOVATiONTEAM `Rio Ruidoso at Hollywood`](https://apps.usgs.gov/hivis/camera/NM_Rio_Ruidoso_at_Hollywood) // [@nasa-pds fwd to `Mayor LA` pds-engineering.jpl.nasa.gov/](https://pds-engineering.jpl.nasa.gov/)
 
