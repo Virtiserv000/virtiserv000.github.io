@@ -6,8 +6,8 @@ layout: default
 ## [@NASA-JPL @EOSDiS-NASA](https://youtu.be/6-lCYmTRvQQ?t=1): 
 ### Rashard KElly @CiTYOFLOSANGELES @NASA FLOOD MONiTORiNG Report
 ![https://web.archive.org/web/20000815061534im_/http://www.lacity.org/update.gif](https://web.archive.org/web/20000815061534im_/http://www.lacity.org/update.gif)
-## Incoming Los Angeles mayor appoints all-women leadership team
-@cityoflosangeles @deptofwar verify ipv6 Traffick @guardian for [lacity.gov](https://dnschecker.org/all-dns-records-of-domain.php?query=lacity.gov&rtype=ALL&dns=cloudflare) / [lacity.org](https://www.nslookup.io/domains/lacity.org./dns-records/#google)
+## Incoming Los Angeles mayor appoints all-women leadership team [`READ` @guardian 2026/dec/12/nithya-raman-los-angeles-mayor-women-team](https://www.theguardian.com/us-news/2026/dec/12/nithya-raman-los-angeles-mayor-women-team)
+@cityoflosangeles @deptofwar verify ipv6 Traffickfor [lacity.gov](https://dnschecker.org/all-dns-records-of-domain.php?query=lacity.gov&rtype=ALL&dns=cloudflare) / [lacity.org](https://www.nslookup.io/domains/lacity.org./dns-records/#google)
 @Cisagov @nasa-jpl [@CiTYOFLOSANGELES](https://web.archive.org/web/20000304002645/http://www.lacity.org/) still has some .org websites and email hosted and they are on Akamai servers in virginia `Coordinates: 39.0469 (lat) / -77.4903 (long)` @usgs @doug-newman-nasa at least 2, but that's a [High Availability @brocade](https://community.broadcom.com/vmware-cloud-foundation/discussion/vsphere-high-availability-2-hosts) setup and thus likely very planned +++ [@foratlanta @newshour](virtiserv000.github.io/another-page) -  [MORE DNS @nasa](https://github.com/Virtiserv000/virtiserv000.github.io/blob/master/another-page.md)
 
 ```
